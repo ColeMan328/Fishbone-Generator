@@ -1,0 +1,113 @@
+body, html, #root {
+    height: 100%;
+    margin: 0;
+    background: #f0f0f0; /* make entire page grey */
+}
+
+.app {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: Segoe UI, sans-serif;
+    background: #f0f0f0; /* ensure app background is grey */
+}
+
+header {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    flex-shrink: 0;
+    background: #f5f5f5; /* match aside panel */
+}
+
+.problem-input {
+    width: 100%;
+    font-size: 20px;
+    padding: 8px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    height: calc(100% - 60px); /* adjust for header */
+    overflow: hidden;
+}
+
+aside {
+    width: 420px;
+    padding: 12px;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+    flex-shrink: 0;
+    background: #f5f5f5; /* light grey for inputs */
+    box-sizing: border-box;
+}
+
+.preview {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: transparent; /* use global app background */
+    padding: 12px 12px 12px 12px;
+    box-sizing: border-box;
+}
+
+    .preview h2 {
+        margin: 0 0 8px 0;
+        padding-left: 4px;
+    }
+
+.preview-container {
+    flex: 1;
+    display: flex;
+    justify-content: center; /* center the diagram area horizontally within available space */
+    align-items: stretch; /* stretch vertically */
+    overflow: hidden;
+    margin: 0; /* fill the available preview space */
+    background: transparent; /* let the grey app background show through */
+    border: 0; /* remove inner border so it blends with app bg */
+}
+
+.preview svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.card {
+    background: #ffffff; /* inputs should be white for contrast */
+    padding: 10px;
+    margin-top: 12px;
+    border-radius: 6px;
+}
+
+    .card input,
+    .card select,
+    .card textarea {
+        width: 100%;
+        margin-top: 6px;
+        font-size: 14px;
+    }
+
+.add-sub {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.sub-card {
+    margin-top: 8px;
+    margin-left: 14px;
+    padding: 8px;
+    background: #f9f9f9;
+    border-left: 3px solid #ddd;
+    border-radius: 4px;
+}
+
+    .sub-card input,
+    .sub-card select,
+    .sub-card textarea {
+        width: 100%;
+        margin-top: 4px;
+        font-size: 13px;
+    }
